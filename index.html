@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Shift — Notícias & Cultura</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="import" href="component.html">
+</head>
+<body>
+  <div class="container" role="main">
+    <header class="site-header" aria-label="Cabeçalho do site">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">Shift</div>
+        <div class="muted" style="font-weight:600;">Notícias • Cultura • Negócios</div>
+      </div>
+
+      <nav class="top-nav" role="navigation" aria-label="Menu principal">
+        <a href="#">Home</a>
+        <a href="#">Política</a>
+        <a href="#">Economia</a>
+        <a href="#">Cultura</a>
+        <a href="#">Estilo</a>
+        <button class="search" aria-label="Pesquisar">🔍</button>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <!-- coluna principal -->
+      <section>
+        <!-- HERO -->
+        <article class="hero" aria-labelledby="hero-title">
+          <div class="img" style="background-image: url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1600&auto=format&fit=crop');"></div>
+          <div class="overlay">
+            <div class="kicker">Reportagem Especial</div>
+            <h1 id="hero-title">Como a cultura contemporânea está redesenhando as grandes cidades</h1>
+            <p class="lead">Um mergulho em decisões, estilos e pessoas que estão transformando metrópoles — e o impacto que isso tem na vida de todo mundo.</p>
+            <div style="display:flex;gap:1rem;align-items:center;margin-top:0.6rem;">
+              <div class="byline2">Por Marina Alves • 30 out 2025</div>
+              <a class="btn" href="#">Ler matéria <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Grade de artigos -->
+        <div class="articles" aria-label="Artigos recentes">
+          <article class="card" aria-labelledby="a1">
+            <div class="thumb" style="background-image:url('https://images.adsttc.com/media/images/5ed8/477b/b357/65e6/b400/008d/newsletter/88.jpg?1591232373?q=80&w=1200&auto=format&fit=crop');"></div>
+            <div class="meta">
+              <div class="kicker" style="font-size:0.78rem;color:var(--accent)">Opinião</div>
+              <h3 id="a1">A nova arquitetura do impacto social</h3>
+              <p class="muted">Entrevista com arquitetos que priorizam comunidade e resiliência.</p>
+            </div>
+          </article>
+
+          <article class="card" aria-labelledby="a2">
+            <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop');"></div>
+            <div class="meta">
+              <div class="kicker" style="font-size:0.78rem;color:#b3472b">Economia</div>
+              <h3 id="a2">Startups que estão salvando pequenas cidades</h3>
+              <p class="muted">Modelos de negócios que promovem revitalização local e emprego.</p>
+            </div>
+          </article>
+
+          <article class="card" aria-labelledby="a3">
+            <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?q=80&w=1200&auto=format&fit=crop');"></div>
+            <div class="meta">
+              <div class="kicker" style="font-size:0.78rem;color:#2a7b3b">Cultura</div>
+              <h3 id="a3">Festivais que marcaram a década</h3>
+              <p class="muted">Do underground ao mainstream: o que ficou e o que passou.</p>
+            </div>
+          </article>
+
+          <article class="card" aria-labelledby="a4">
+            <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=1200&auto=format&fit=crop');"></div>
+            <div class="meta">
+              <div class="kicker" style="font-size:0.78rem;color:#4b3b7a">Estilo</div>
+              <h3 id="a4">Moda e identidade: peças que contam histórias</h3>
+              <p class="muted">Quando o vestuário se torna memória e manifesto.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar" aria-label="Barra lateral">
+        <div class="widget">
+          <h4>Em alta 🔥</h4>
+          <ul class="trending" aria-live="polite">
+            <li><span>1. Eleições 2026</span><span class="muted">— análise</span></li>
+            <li><span>2. Cripto e regulação</span><span class="muted">— mercado</span></li>
+            <li><span>3. Arte urbana</span><span class="muted">— cultura</span></li>
+          </ul>
+        </div>
+
+        <div class="widget newsletter" aria-labelledby="news-signup">
+          <h4 id="news-signup">Newsletter</h4>
+          <p class="muted">Resumo semanal com as matérias mais importantes.</p>
+          <form onsubmit="event.preventDefault(); alert('Obrigado — inscrição testada!');" aria-label="Formulário de inscrição">
+            <label for="email" class="muted" style="display:block;margin-bottom:0.4rem">Seu e-mail</label>
+            <input id="email" type="email" placeholder="seu@exemplo.com" required>
+            <button class="btn" type="submit">Inscrever</button>
+          </form>
+        </div>
+
+        <div class="widget">
+          <h4>Sobre</h4>
+          <p class="muted" style="margin:0">Shift é um projeto fictício criado para apenas para fins acadêmicos.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div>© <strong>Shift</strong> — 2025</div>
+      <div style="opacity:0.8">Contato • Política de privacidade • Anuncie</div>
+    </footer>
+  </div>
+</body>
+</html>
